@@ -1,0 +1,21 @@
+# ninja log v6
+2	55	7792247355087648	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	af5bd78737b3cd5f
+2	55	7792247355087648	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	af5bd78737b3cd5f
+55	1973	7792247374271565	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	55c5fc71e387ac5c
+55	1973	7792247374271565	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	55c5fc71e387ac5c
+1973	2094	7792247374311980	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	dc3597c0e569dabf
+1973	2094	7792247374311980	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	dc3597c0e569dabf
+2094	2152	7792247376062120	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	21f82cc6af76be45
+2094	2152	7792247376062120	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	21f82cc6af76be45
+2152	2196	7792247376504026	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	416a4545089d2bd4
+2152	2196	7792247376504026	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	416a4545089d2bd4
+2197	2245	7792247376980749	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	58a4a879fe73af2d
+2197	2245	7792247376980749	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	58a4a879fe73af2d
+2245	2291	7792247377445851	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	a6b5f13e9b34d3d0
+2245	2291	7792247377445851	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	a6b5f13e9b34d3d0
+2291	2338	7792247377921209	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	be78ceb789896a10
+2291	2338	7792247377921209	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	be78ceb789896a10
+2338	2404	7792247378573177	CMakeFiles/ogg-populate-complete	be451a6c8f04e598
+2338	2404	7792247378573177	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	be451a6c8f04e598
+2338	2404	7792247378573177	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete	be451a6c8f04e598
+2338	2404	7792247378573177	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	be451a6c8f04e598

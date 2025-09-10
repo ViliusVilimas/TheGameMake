@@ -1,0 +1,21 @@
+# ninja log v6
+2	49	7792247436434241	flac-populate-prefix/src/flac-populate-stamp/flac-populate-mkdir	9810df3c19c51a8b
+2	49	7792247436434241	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-mkdir	9810df3c19c51a8b
+50	2743	7792247463365748	flac-populate-prefix/src/flac-populate-stamp/flac-populate-download	ca59b9e453e93702
+50	2743	7792247463365748	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-download	ca59b9e453e93702
+2743	2867	7792247463415722	flac-populate-prefix/src/flac-populate-stamp/flac-populate-update	5bb562955c4faf24
+2743	2867	7792247463415722	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-update	5bb562955c4faf24
+2867	2932	7792247465256859	flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch	ca008c9862a6bb28
+2867	2932	7792247465256859	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-patch	ca008c9862a6bb28
+2932	2975	7792247465698910	flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure	e86363185d0ee8f1
+2932	2975	7792247465698910	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-configure	e86363185d0ee8f1
+2975	3021	7792247466146702	flac-populate-prefix/src/flac-populate-stamp/flac-populate-build	e48fb44428d7856c
+2975	3021	7792247466146702	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-build	e48fb44428d7856c
+3022	3065	7792247466602037	flac-populate-prefix/src/flac-populate-stamp/flac-populate-install	c23165f3b46b9671
+3022	3065	7792247466602037	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-install	c23165f3b46b9671
+3066	3110	7792247467044593	flac-populate-prefix/src/flac-populate-stamp/flac-populate-test	4f5d15a6bb21cab6
+3066	3110	7792247467044593	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-test	4f5d15a6bb21cab6
+3110	3169	7792247467634465	CMakeFiles/flac-populate-complete	73e21751c2a91992
+3110	3169	7792247467634465	flac-populate-prefix/src/flac-populate-stamp/flac-populate-done	73e21751c2a91992
+3110	3169	7792247467634465	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/flac-subbuild/CMakeFiles/flac-populate-complete	73e21751c2a91992
+3110	3169	7792247467634465	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/flac-subbuild/flac-populate-prefix/src/flac-populate-stamp/flac-populate-done	73e21751c2a91992
