@@ -1,0 +1,21 @@
+# ninja log v6
+3	63	7792247131532849	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	2f7188fecc9861c
+3	63	7792247131532849	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	2f7188fecc9861c
+63	7410	7792247205037882	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	776a15bde1c01b47
+63	7410	7792247205037882	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	776a15bde1c01b47
+7411	7547	7792247205077897	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	796ec051e2dcb067
+7411	7547	7792247205077897	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update	796ec051e2dcb067
+7548	7596	7792247206892613	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	3bf462e506609961
+7548	7596	7792247206892613	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch	3bf462e506609961
+7597	7643	7792247207362731	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	336b071016792e19
+7597	7643	7792247207362731	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	336b071016792e19
+7644	7691	7792247207842833	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	880aa1402efc4977
+7644	7691	7792247207842833	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	880aa1402efc4977
+7692	7740	7792247208322939	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	902fb39bdae9e5c8
+7692	7740	7792247208322939	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	902fb39bdae9e5c8
+7740	7790	7792247208823052	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	6c7aff1ecee8398c
+7740	7790	7792247208823052	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	6c7aff1ecee8398c
+7790	7856	7792247209483195	CMakeFiles/sfml-populate-complete	6f225d06ce95be19
+7790	7856	7792247209483195	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	6f225d06ce95be19
+7790	7856	7792247209483195	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete	6f225d06ce95be19
+7790	7856	7792247209483195	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	6f225d06ce95be19

@@ -1,0 +1,21 @@
+# ninja log v6
+2	55	7792247243279583	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	c93eeb950e5d1a58
+2	55	7792247243279583	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-mkdir	c93eeb950e5d1a58
+55	10449	7792247347227810	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	7e9acaaa0ce3efff
+55	10449	7792247347227810	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-download	7e9acaaa0ce3efff
+10450	10572	7792247347271984	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	b93cf3b68b4d029c
+10450	10572	7792247347271984	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-update	b93cf3b68b4d029c
+10572	10627	7792247349003487	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	a56fce09fc97daa5
+10572	10627	7792247349003487	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-patch	a56fce09fc97daa5
+10627	10669	7792247349428627	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	57d1059767e015af
+10627	10669	7792247349428627	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-configure	57d1059767e015af
+10670	10712	7792247349849036	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	5c4bb6d1c1624c96
+10670	10712	7792247349849036	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-build	5c4bb6d1c1624c96
+10712	10754	7792247350269126	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	cdaefa29714ad986
+10712	10754	7792247350269126	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-install	cdaefa29714ad986
+10754	10797	7792247350708859	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	e1a2619481ab6883
+10754	10797	7792247350708859	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-test	e1a2619481ab6883
+10797	10856	7792247351297902	CMakeFiles/freetype-populate-complete	c456365a87f3bbfa
+10797	10856	7792247351297902	freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	c456365a87f3bbfa
+10797	10856	7792247351297902	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/freetype-subbuild/CMakeFiles/freetype-populate-complete	c456365a87f3bbfa
+10797	10856	7792247351297902	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/freetype-subbuild/freetype-populate-prefix/src/freetype-populate-stamp/freetype-populate-done	c456365a87f3bbfa

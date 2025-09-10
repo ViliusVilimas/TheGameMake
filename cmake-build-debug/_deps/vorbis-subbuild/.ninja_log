@@ -1,0 +1,21 @@
+# ninja log v6
+2	49	7792247543737739	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	51f227eb1b09b22d
+2	49	7792247543737739	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	51f227eb1b09b22d
+49	3711	7792247580359632	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	4a1906355f580986
+49	3711	7792247580359632	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	4a1906355f580986
+3711	3837	7792247580409646	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	2bab4c0027a205af
+3711	3837	7792247580409646	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	2bab4c0027a205af
+3837	3896	7792247582216287	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	4304c4529f5520ec
+3837	3896	7792247582216287	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	4304c4529f5520ec
+3897	3941	7792247582659961	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	548a4458e80025f9
+3897	3941	7792247582659961	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	548a4458e80025f9
+3941	3986	7792247583106982	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	d08bc3980637922d
+3941	3986	7792247583106982	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	d08bc3980637922d
+3986	4030	7792247583552241	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	643af5f75fc3de85
+3986	4030	7792247583552241	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	643af5f75fc3de85
+4031	4073	7792247583987701	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	6ac3194be5600520
+4031	4073	7792247583987701	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	6ac3194be5600520
+4073	4141	7792247584654817	CMakeFiles/vorbis-populate-complete	f9d1401d88d203a4
+4073	4141	7792247584654817	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	f9d1401d88d203a4
+4073	4141	7792247584654817	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete	f9d1401d88d203a4
+4073	4141	7792247584654817	C:/Users/user/Desktop/TheGameMake/cmake-build-debug/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	f9d1401d88d203a4
